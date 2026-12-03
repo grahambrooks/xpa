@@ -1,5 +1,5 @@
 # Pinned so laptop, CI and release builds share a compiler.
 # Keep `channel` identical to `rust-version` in Cargo.toml; CI fails if they drift.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
